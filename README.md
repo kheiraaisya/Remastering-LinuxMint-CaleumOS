@@ -20,3 +20,11 @@ copy /b CaelumOS.iso.part-00+CaelumOS.iso.part-01+CaelumOS.iso.part-02+CaelumOS.
 
 ### Desktop
 ![CaelumOS desktop](screenshots/caelumos-desktop.png)
+
+## Desktop themes
+
+### Lucent — Light
+![Lucent light theme](screenshots/lucent-light.png)
+
+### Nooctis — Dark
+![Nooctis dark theme](screenshots/nooctis-dark.png)
