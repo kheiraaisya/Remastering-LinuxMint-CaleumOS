@@ -26,4 +26,4 @@ copy /b CaelumOS.iso.part-00+CaelumOS.iso.part-01+CaelumOS.iso.part-02+CaelumOS.
 ![Lucent light theme](screenshots/lucent-light.png)
 
 ### Nooctis — Dark
-![Nooctis dark theme](screenshots/nooctis-dark.png)
+![Noctis dark theme](screenshots/nooctis-dark.png)
