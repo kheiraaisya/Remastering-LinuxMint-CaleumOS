@@ -2,7 +2,7 @@
 
 ## CaelumOS ISO
 
-The 7.46 GB ISO is stored as four Git LFS parts because GitHub limits each LFS file to 2 GB on Free/Pro plans.
+The 7.3 GB ISO is stored as four Git LFS parts because GitHub limits each LFS file to 2 GB on Free/Pro plans.
 
 After cloning the repository with Git LFS installed, rebuild the ISO in Windows Command Prompt from this folder:
 
